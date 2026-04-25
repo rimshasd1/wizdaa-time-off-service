@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+*.sqlite
+.env
+*.env.*
+.DS_Store
