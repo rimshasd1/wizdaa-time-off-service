@@ -195,8 +195,12 @@ cd time-off-service
 # Unit tests (no DB, no HTTP)
 npm test
 
-# Integration tests (in-memory SQLite + Supertest, HCM mocked)
+# Integration + E2E tests (in-memory SQLite + Supertest, HCM mocked)
 npm run test:e2e
+
+# Full combined coverage report (unit + integration + E2E)
+npm run test:cov
+# Opens coverage/index.html for line-by-line proof
 ```
 
 ### What's covered
